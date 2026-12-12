@@ -1,0 +1,76 @@
+{
+  "accuracy": 0.6616666666666666,
+  "macro_f1": 0.6463157894736842,
+  "per_class": {
+    "negative": {
+      "precision": 0.8105590062111802,
+      "recall": 0.6476426799007444,
+      "f1-score": 0.72,
+      "support": 403.0
+    },
+    "positive": {
+      "precision": 0.4892086330935252,
+      "recall": 0.6903553299492385,
+      "f1-score": 0.5726315789473684,
+      "support": 197.0
+    },
+    "accuracy": 0.6616666666666666,
+    "macro avg": {
+      "precision": 0.6498838196523526,
+      "recall": 0.6689990049249914,
+      "f1-score": 0.6463157894736842,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.70504896703755,
+      "recall": 0.6616666666666666,
+      "f1-score": 0.6716140350877192,
+      "support": 600.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      261,
+      142
+    ],
+    [
+      61,
+      136
+    ]
+  ],
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "template": "standard",
+  "config": "four",
+  "shots": 4,
+  "seed": 42,
+  "precision": "bf16",
+  "attention": "sdpa",
+  "article_budget": 1536,
+  "context_budget": 8192,
+  "mode": "full",
+  "demo_ids": [
+    "110108655",
+    "92184367",
+    "108379207",
+    "123110734"
+  ],
+  "system": "Classify the overall economic tone of the news article as positive or negative. Consider the balance of economic developments, not the emotional tone of the writing. Return only the label: positive or negative.",
+  "label_token_ids": {
+    "negative": [
+      42224
+    ],
+    "positive": [
+      30487
+    ]
+  },
+  "n": 600,
+  "mean_latency_s": 0.05821554999953757,
+  "p95_latency_s": 0.062028430623467995,
+  "articles_per_second": 17.14465525514534,
+  "mean_prompt_tokens": 1703.2233333333334,
+  "max_prompt_tokens": 2700,
+  "truncated_prompts": 0,
+  "peak_allocated_mib": 3743.779296875,
+  "peak_reserved_mib": 9270.0
+}

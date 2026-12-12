@@ -1,0 +1,73 @@
+{
+  "accuracy": 0.7066666666666667,
+  "macro_f1": 0.6496768800010615,
+  "per_class": {
+    "negative": {
+      "precision": 0.7585421412300684,
+      "recall": 0.826302729528536,
+      "f1-score": 0.7909738717339667,
+      "support": 403.0
+    },
+    "positive": {
+      "precision": 0.5652173913043478,
+      "recall": 0.4619289340101523,
+      "f1-score": 0.5083798882681564,
+      "support": 197.0
+    },
+    "accuracy": 0.7066666666666667,
+    "macro avg": {
+      "precision": 0.661879766267208,
+      "recall": 0.6441158317693442,
+      "f1-score": 0.6496768800010615,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.6950671816711235,
+      "recall": 0.7066666666666667,
+      "f1-score": 0.6981888471626924,
+      "support": 600.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      333,
+      70
+    ],
+    [
+      106,
+      91
+    ]
+  ],
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "template": "explicit",
+  "config": "one_negative",
+  "shots": 1,
+  "seed": 42,
+  "precision": "bf16",
+  "attention": "sdpa",
+  "article_budget": 1536,
+  "context_budget": 8192,
+  "mode": "full",
+  "demo_ids": [
+    "110108655"
+  ],
+  "system": "Classify the overall economic tone of the article. Positive means predominantly favorable economic developments; negative means predominantly unfavorable developments. Weigh conflicting signals in context. Return only positive or negative.",
+  "label_token_ids": {
+    "negative": [
+      42224
+    ],
+    "positive": [
+      30487
+    ]
+  },
+  "n": 600,
+  "mean_latency_s": 0.028157207997282968,
+  "p95_latency_s": 0.03216012991033494,
+  "articles_per_second": 35.38847569865027,
+  "mean_prompt_tokens": 651.2233333333334,
+  "max_prompt_tokens": 1648,
+  "truncated_prompts": 0,
+  "peak_allocated_mib": 3436.24267578125,
+  "peak_reserved_mib": 5468.0
+}

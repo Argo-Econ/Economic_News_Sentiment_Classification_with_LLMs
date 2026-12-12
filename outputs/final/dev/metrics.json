@@ -1,0 +1,179 @@
+{
+  "runs": {
+    "icl": [
+      {
+        "accuracy": 0.7033333333333334,
+        "macro_f1": 0.6747036391768906,
+        "per_class": {
+          "negative": {
+            "precision": 0.8,
+            "recall": 0.7444168734491315,
+            "f1-score": 0.7712082262210797,
+            "support": 403.0
+          },
+          "positive": {
+            "precision": 0.5422222222222223,
+            "recall": 0.6192893401015228,
+            "f1-score": 0.5781990521327014,
+            "support": 197.0
+          },
+          "accuracy": 0.7033333333333334,
+          "macro avg": {
+            "precision": 0.6711111111111112,
+            "recall": 0.6818531067753272,
+            "f1-score": 0.6747036391768906,
+            "support": 600.0
+          },
+          "weighted avg": {
+            "precision": 0.7153629629629631,
+            "recall": 0.7033333333333334,
+            "f1-score": 0.7078368807287287,
+            "support": 600.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            300,
+            103
+          ],
+          [
+            75,
+            122
+          ]
+        ],
+        "mean_latency_s": 0.026888315006702516,
+        "p95_latency_s": 0.0289566580671817,
+        "articles_per_second": 37.18290958526362,
+        "peak_allocated_mib": 3370.2529296875,
+        "peak_reserved_mib": 5048.0,
+        "mean_prompt_tokens": 427.22333333333336,
+        "truncated": 0
+      }
+    ],
+    "lora": [
+      {
+        "accuracy": 0.7666666666666667,
+        "macro_f1": 0.7147359269723974,
+        "per_class": {
+          "negative": {
+            "precision": 0.7902869757174393,
+            "recall": 0.8883374689826302,
+            "f1-score": 0.8364485981308412,
+            "support": 403.0
+          },
+          "positive": {
+            "precision": 0.6938775510204082,
+            "recall": 0.5177664974619289,
+            "f1-score": 0.5930232558139535,
+            "support": 197.0
+          },
+          "accuracy": 0.7666666666666667,
+          "macro avg": {
+            "precision": 0.7420822633689237,
+            "recall": 0.7030519832222796,
+            "f1-score": 0.7147359269723974,
+            "support": 600.0
+          },
+          "weighted avg": {
+            "precision": 0.7586325479419141,
+            "recall": 0.7666666666666667,
+            "f1-score": 0.7565239440701297,
+            "support": 600.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            358,
+            45
+          ],
+          [
+            95,
+            102
+          ]
+        ],
+        "mean_latency_s": 0.03549407413035321,
+        "p95_latency_s": 0.03783307052217424,
+        "articles_per_second": 28.169226379927032,
+        "peak_allocated_mib": 3378.5654296875,
+        "peak_reserved_mib": 5048.0,
+        "mean_prompt_tokens": 427.22333333333336,
+        "truncated": 0
+      }
+    ]
+  },
+  "comparison": {
+    "delta_macro_f1": 0.04003228779550683,
+    "ci95": [
+      0.0023021457194554507,
+      0.07666475222274459
+    ],
+    "both_correct": 387,
+    "both_wrong": 105,
+    "lora_fixes": 73,
+    "lora_new_errors": 35,
+    "majority": {
+      "accuracy": 0.6716666666666666,
+      "macro_f1": 0.4017946161515454,
+      "per_class": {
+        "negative": {
+          "precision": 0.6716666666666666,
+          "recall": 1.0,
+          "f1-score": 0.8035892323030908,
+          "support": 403.0
+        },
+        "positive": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 197.0
+        },
+        "accuracy": 0.6716666666666666,
+        "macro avg": {
+          "precision": 0.3358333333333333,
+          "recall": 0.5,
+          "f1-score": 0.4017946161515454,
+          "support": 600.0
+        },
+        "weighted avg": {
+          "precision": 0.4511361111111111,
+          "recall": 0.6716666666666666,
+          "f1-score": 0.5397441010302426,
+          "support": 600.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          403,
+          0
+        ],
+        [
+          197,
+          0
+        ]
+      ]
+    },
+    "by_class": {
+      "negative": {
+        "fixes": 62,
+        "new_errors": 4
+      },
+      "positive": {
+        "fixes": 11,
+        "new_errors": 31
+      }
+    },
+    "dev_replay_delta_from_saved": {
+      "icl": 0.0,
+      "lora": 0.0
+    }
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "system": "Classify the overall economic tone of the news article as positive or negative. Interpret changes in economic indicators relative to their context, expectations and implications. An increase or decrease is not inherently favorable or unfavorable. Distinguish financial-market movements from broader economic conditions where relevant. Return only the label: positive or negative.",
+  "adapter": "B epoch 3",
+  "split": "dev",
+  "dataset_sha256": "d8180fd3202c4dc06775b6e3fe8bab2475cb4f639c93a5861b9926b8310c0b85",
+  "adapter_sha256": "a4d13674d0a8a22fbd5036c09713c66fc55de96ea536efefcc93d646bbc44c61",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "torch": "2.7.1+cu128"
+}

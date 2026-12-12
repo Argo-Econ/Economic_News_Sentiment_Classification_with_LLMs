@@ -1,0 +1,161 @@
+[
+  {
+    "accuracy": 0.765,
+    "macro_f1": 0.7025054945054945,
+    "per_class": {
+      "negative": {
+        "precision": 0.777542372881356,
+        "recall": 0.9106699751861043,
+        "f1-score": 0.8388571428571429,
+        "support": 403.0
+      },
+      "positive": {
+        "precision": 0.71875,
+        "recall": 0.467005076142132,
+        "f1-score": 0.5661538461538461,
+        "support": 197.0
+      },
+      "accuracy": 0.765,
+      "macro avg": {
+        "precision": 0.748146186440678,
+        "recall": 0.6888375256641182,
+        "f1-score": 0.7025054945054945,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.758238877118644,
+        "recall": 0.765,
+        "f1-score": 0.7493195604395605,
+        "support": 600.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        367,
+        36
+      ],
+      [
+        105,
+        92
+      ]
+    ],
+    "n": 600,
+    "mean_latency_s": 0.03603390517450559,
+    "p95_latency_s": 0.038480816956143825,
+    "articles_per_second": 27.750641004039366,
+    "mean_prompt_tokens": 427.22333333333336,
+    "peak_allocated_mib": 3403.3349609375,
+    "peak_reserved_mib": 30530.0,
+    "epoch": 1,
+    "train_loss": 0.6018103502434679,
+    "train_seconds": 215.0563812139444,
+    "cumulative_train_seconds": 215.0563812139444,
+    "train_peak_allocated_mib": 7815.05859375
+  },
+  {
+    "accuracy": 0.7683333333333333,
+    "macro_f1": 0.7067252747252748,
+    "per_class": {
+      "negative": {
+        "precision": 0.7796610169491526,
+        "recall": 0.913151364764268,
+        "f1-score": 0.8411428571428572,
+        "support": 403.0
+      },
+      "positive": {
+        "precision": 0.7265625,
+        "recall": 0.4720812182741117,
+        "f1-score": 0.5723076923076923,
+        "support": 197.0
+      },
+      "accuracy": 0.7683333333333333,
+      "macro avg": {
+        "precision": 0.7531117584745763,
+        "recall": 0.6926162915191898,
+        "f1-score": 0.7067252747252748,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.7622270038841809,
+        "recall": 0.7683333333333333,
+        "f1-score": 0.7528753113553114,
+        "support": 600.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        368,
+        35
+      ],
+      [
+        104,
+        93
+      ]
+    ],
+    "n": 600,
+    "mean_latency_s": 0.03409780597508264,
+    "p95_latency_s": 0.03595424005761742,
+    "articles_per_second": 29.32630071230561,
+    "mean_prompt_tokens": 427.22333333333336,
+    "peak_allocated_mib": 3403.33349609375,
+    "peak_reserved_mib": 30530.0,
+    "epoch": 2,
+    "train_loss": 0.5138678893540054,
+    "train_seconds": 224.69871016801335,
+    "cumulative_train_seconds": 439.75509138195775,
+    "train_peak_allocated_mib": 7815.05859375
+  },
+  {
+    "accuracy": 0.7666666666666667,
+    "macro_f1": 0.7147359269723974,
+    "per_class": {
+      "negative": {
+        "precision": 0.7902869757174393,
+        "recall": 0.8883374689826302,
+        "f1-score": 0.8364485981308412,
+        "support": 403.0
+      },
+      "positive": {
+        "precision": 0.6938775510204082,
+        "recall": 0.5177664974619289,
+        "f1-score": 0.5930232558139535,
+        "support": 197.0
+      },
+      "accuracy": 0.7666666666666667,
+      "macro avg": {
+        "precision": 0.7420822633689237,
+        "recall": 0.7030519832222796,
+        "f1-score": 0.7147359269723974,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.7586325479419141,
+        "recall": 0.7666666666666667,
+        "f1-score": 0.7565239440701297,
+        "support": 600.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        358,
+        45
+      ],
+      [
+        95,
+        102
+      ]
+    ],
+    "n": 600,
+    "mean_latency_s": 0.034905025541471936,
+    "p95_latency_s": 0.037410083948634563,
+    "articles_per_second": 28.6481303157076,
+    "mean_prompt_tokens": 427.22333333333336,
+    "peak_allocated_mib": 3403.3466796875,
+    "peak_reserved_mib": 30530.0,
+    "epoch": 3,
+    "train_loss": 0.46621865407098084,
+    "train_seconds": 218.91766521986574,
+    "cumulative_train_seconds": 658.6727566018235,
+    "train_peak_allocated_mib": 7815.05859375
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "dataset": "MoritzLaurer/sentiment_economy_news",
+  "revision": "888e9109fc831eb91ef59282cefae052675e6b3a",
+  "seed": 42,
+  "sizes": {
+    "train": 2400,
+    "dev": 600,
+    "test": 382
+  },
+  "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct"
+}

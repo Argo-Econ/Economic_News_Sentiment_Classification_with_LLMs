@@ -1,0 +1,5 @@
+split,rows,columns
+train,3000,"text, labels, articleid, relevance, positivity, split, positivity_rounded, idx"
+test,382,"text, labels, articleid, relevance, positivity, split, positivity_rounded, idx"
+train_sample,1000,"text, labels, articleid, relevance, positivity, split, positivity_rounded, idx"
+train_sample_numeric,1000,"text, labels, articleid, relevance, positivity, split, positivity_rounded, idx"

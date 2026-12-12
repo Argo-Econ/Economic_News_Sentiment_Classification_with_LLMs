@@ -1,0 +1,71 @@
+{
+  "accuracy": 0.6983333333333334,
+  "macro_f1": 0.5708714155316097,
+  "per_class": {
+    "negative": {
+      "precision": 0.7118320610687023,
+      "recall": 0.9255583126550868,
+      "f1-score": 0.8047464940668824,
+      "support": 403.0
+    },
+    "positive": {
+      "precision": 0.6052631578947368,
+      "recall": 0.233502538071066,
+      "f1-score": 0.336996336996337,
+      "support": 197.0
+    },
+    "accuracy": 0.6983333333333334,
+    "macro avg": {
+      "precision": 0.6585476094817195,
+      "recall": 0.5795304253630764,
+      "f1-score": 0.5708714155316097,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.676841937859917,
+      "recall": 0.6983333333333334,
+      "f1-score": 0.65116852582872,
+      "support": 600.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      373,
+      30
+    ],
+    [
+      151,
+      46
+    ]
+  ],
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "template": "numeric",
+  "config": "zero",
+  "shots": 0,
+  "seed": 42,
+  "precision": "bf16",
+  "attention": "sdpa",
+  "article_budget": 1536,
+  "context_budget": 8192,
+  "mode": "full",
+  "demo_ids": [],
+  "system": "Classify the overall economic tone of the news article as positive or negative. Interpret changes in economic indicators relative to their context, expectations and implications. An increase or decrease is not inherently favorable or unfavorable. Distinguish financial-market movements from broader economic conditions where relevant. Return only the label: positive or negative.",
+  "label_token_ids": {
+    "negative": [
+      17728
+    ],
+    "positive": [
+      16185
+    ]
+  },
+  "n": 600,
+  "mean_latency_s": 0.023128332609776408,
+  "p95_latency_s": 0.026427712861914185,
+  "articles_per_second": 43.05125071855198,
+  "mean_prompt_tokens": 438.845,
+  "max_prompt_tokens": 1449,
+  "truncated_prompts": 0,
+  "peak_allocated_mib": 3413.98828125,
+  "peak_reserved_mib": 4134.0
+}

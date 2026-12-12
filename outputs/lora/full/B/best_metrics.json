@@ -1,0 +1,77 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "system": "Classify the overall economic tone of the news article as positive or negative. Interpret changes in economic indicators relative to their context, expectations and implications. An increase or decrease is not inherently favorable or unfavorable. Distinguish financial-market movements from broader economic conditions where relevant. Return only the label: positive or negative.",
+  "template": "numeric",
+  "shots": 0,
+  "rank": 16,
+  "alpha": 32,
+  "learning_rate": 0.0002,
+  "epochs": 3,
+  "batch_size": 2,
+  "gradient_accumulation": 8,
+  "trainable_parameters": 2179072,
+  "total_parameters": 1545893376,
+  "seed": 42,
+  "mode": "full",
+  "config": "B",
+  "precision": "bf16",
+  "attention": "sdpa",
+  "article_budget": 1536,
+  "max_sequence_length": 2048,
+  "training_target": "label tokens only, no EOS",
+  "n_train": 2400,
+  "n_dev": 600,
+  "accuracy": 0.7666666666666667,
+  "macro_f1": 0.7147359269723974,
+  "per_class": {
+    "negative": {
+      "precision": 0.7902869757174393,
+      "recall": 0.8883374689826302,
+      "f1-score": 0.8364485981308412,
+      "support": 403.0
+    },
+    "positive": {
+      "precision": 0.6938775510204082,
+      "recall": 0.5177664974619289,
+      "f1-score": 0.5930232558139535,
+      "support": 197.0
+    },
+    "accuracy": 0.7666666666666667,
+    "macro avg": {
+      "precision": 0.7420822633689237,
+      "recall": 0.7030519832222796,
+      "f1-score": 0.7147359269723974,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.7586325479419141,
+      "recall": 0.7666666666666667,
+      "f1-score": 0.7565239440701297,
+      "support": 600.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      358,
+      45
+    ],
+    [
+      95,
+      102
+    ]
+  ],
+  "n": 600,
+  "mean_latency_s": 0.034905025541471936,
+  "p95_latency_s": 0.037410083948634563,
+  "articles_per_second": 28.6481303157076,
+  "mean_prompt_tokens": 427.22333333333336,
+  "peak_allocated_mib": 3403.3466796875,
+  "peak_reserved_mib": 30530.0,
+  "epoch": 3,
+  "train_loss": 0.46621865407098084,
+  "train_seconds": 218.91766521986574,
+  "cumulative_train_seconds": 658.6727566018235,
+  "train_peak_allocated_mib": 7815.05859375,
+  "adapter_path": "/content/HW12/models/lora/full/B/best"
+}

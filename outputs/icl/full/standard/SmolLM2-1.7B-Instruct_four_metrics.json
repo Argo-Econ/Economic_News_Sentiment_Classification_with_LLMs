@@ -1,0 +1,76 @@
+{
+  "accuracy": 0.6433333333333333,
+  "macro_f1": 0.6279511816316833,
+  "per_class": {
+    "negative": {
+      "precision": 0.7962382445141066,
+      "recall": 0.630272952853598,
+      "f1-score": 0.703601108033241,
+      "support": 403.0
+    },
+    "positive": {
+      "precision": 0.4697508896797153,
+      "recall": 0.6700507614213198,
+      "f1-score": 0.5523012552301255,
+      "support": 197.0
+    },
+    "accuracy": 0.6433333333333333,
+    "macro avg": {
+      "precision": 0.6329945670969109,
+      "recall": 0.6501618571374589,
+      "f1-score": 0.6279511816316833,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.6890415630101482,
+      "recall": 0.6433333333333333,
+      "f1-score": 0.6539243230295514,
+      "support": 600.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      254,
+      149
+    ],
+    [
+      65,
+      132
+    ]
+  ],
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "template": "standard",
+  "config": "four",
+  "shots": 4,
+  "seed": 42,
+  "precision": "bf16",
+  "attention": "sdpa",
+  "article_budget": 1536,
+  "context_budget": 8192,
+  "mode": "full",
+  "demo_ids": [
+    "110108655",
+    "92184367",
+    "108379207",
+    "123110734"
+  ],
+  "system": "Classify the overall economic tone of the news article as positive or negative. Consider the balance of economic developments, not the emotional tone of the writing. Return only the label: positive or negative.",
+  "label_token_ids": {
+    "negative": [
+      17728
+    ],
+    "positive": [
+      16185
+    ]
+  },
+  "n": 600,
+  "mean_latency_s": 0.06828193219029345,
+  "p95_latency_s": 0.07718487888341768,
+  "articles_per_second": 14.617385432275874,
+  "mean_prompt_tokens": 1742.845,
+  "max_prompt_tokens": 2753,
+  "truncated_prompts": 0,
+  "peak_allocated_mib": 3541.18603515625,
+  "peak_reserved_mib": 5564.0
+}

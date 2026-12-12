@@ -1,0 +1,73 @@
+{
+  "accuracy": 0.66,
+  "macro_f1": 0.6410093971069581,
+  "per_class": {
+    "negative": {
+      "precision": 0.7970149253731343,
+      "recall": 0.6625310173697271,
+      "f1-score": 0.7235772357723578,
+      "support": 403.0
+    },
+    "positive": {
+      "precision": 0.4867924528301887,
+      "recall": 0.6548223350253807,
+      "f1-score": 0.5584415584415584,
+      "support": 197.0
+    },
+    "accuracy": 0.66,
+    "macro avg": {
+      "precision": 0.6419036891016615,
+      "recall": 0.6586766761975539,
+      "f1-score": 0.6410093971069581,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.6951585468882006,
+      "recall": 0.66,
+      "f1-score": 0.6693576883820787,
+      "support": 600.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      267,
+      136
+    ],
+    [
+      68,
+      129
+    ]
+  ],
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "template": "mixed",
+  "config": "one_negative",
+  "shots": 1,
+  "seed": 42,
+  "precision": "bf16",
+  "attention": "sdpa",
+  "article_budget": 1536,
+  "context_budget": 8192,
+  "mode": "full",
+  "demo_ids": [
+    "110108655"
+  ],
+  "system": "Classify the overall economic tone of the news article as positive or negative. Weigh favorable and unfavorable developments by their relative economic importance. When signals conflict, identify the dominant economic message rather than counting sentiment words. Return only the label: positive or negative.",
+  "label_token_ids": {
+    "negative": [
+      42224
+    ],
+    "positive": [
+      30487
+    ]
+  },
+  "n": 600,
+  "mean_latency_s": 0.028402987141162156,
+  "p95_latency_s": 0.032282099849544464,
+  "articles_per_second": 35.08763236097492,
+  "mean_prompt_tokens": 666.2233333333334,
+  "max_prompt_tokens": 1663,
+  "truncated_prompts": 0,
+  "peak_allocated_mib": 3440.28662109375,
+  "peak_reserved_mib": 5508.0
+}
